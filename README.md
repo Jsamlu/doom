@@ -2,7 +2,7 @@
 
 A first-person 3D simulation inspired by classic Doom, built from scratch in Python using a raycasting engine to simulate depth, perspective, and real-time rendering.
 
-This project demonstrates core computer graphics concepts, low-level rendering logic, and game-engine fundamentals without relying on prebuilt engines.
+This project low-level rendering logic, and game-engine fundamentals using Pygame library.
 
 📌 Features
 
@@ -49,9 +49,6 @@ doom/
 │── raycasting.py        # Core raycasting logic
 │── rendering.py         # Wall and scene rendering
 │── assets/              # Textures / resources (if applicable)
-
-
-(Structure may vary slightly based on implementation)
 
 ▶️ How to Run Locally
 1️⃣ Clone the repository
